@@ -1,0 +1,17 @@
+C:\Users\Administrator\source\repos\manage 360\bin\Debug\net8.0-windows\manage 360.exe
+C:\Users\Administrator\source\repos\manage 360\bin\Debug\net8.0-windows\manage 360.deps.json
+C:\Users\Administrator\source\repos\manage 360\bin\Debug\net8.0-windows\manage 360.runtimeconfig.json
+C:\Users\Administrator\source\repos\manage 360\bin\Debug\net8.0-windows\manage 360.dll
+C:\Users\Administrator\source\repos\manage 360\bin\Debug\net8.0-windows\manage 360.pdb
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\manage_360.Form1.resources
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\manage 360.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\manage 360.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\manage 360.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\manage 360.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\manage 360.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\manage 360.sourcelink.json
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\manage 360.dll
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\refint\manage 360.dll
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\manage 360.pdb
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\manage 360.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\manage 360\obj\Debug\net8.0-windows\ref\manage 360.dll
